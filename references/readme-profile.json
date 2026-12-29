@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 020｜Impasto Micro-Landscape: rebuilds the subject and story of a photo as a tactile miniature scene growing out of real impasto paint: on wide warm-white or ivory textured paper sits one irregular, directional island of palette-knife paint — a diagonal band, a scraped block or a torn stroke — with visible ridges, scrapes, broken edges and soft shadows from its thickness, and the subject modelled inside it like a small recognisable sculpture, in a dominant paint colour plus dark structure and key highlights drawn from the photo, with a short meaningful title and a few tiny editorial notes (exact user text is used word for word). Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-020 or asks for impasto miniature scenes, palette-knife sculpted paint or textured paint-island illustration from a photo.",
+  "skill_description": "XXD Panel 020｜Scraped Paint Island · Palette-Knife Impasto · Paper Relief: rebuilds the subject and story of a photo as a tactile miniature scene growing out of real impasto paint: on wide warm-white or ivory textured paper sits one irregular, directional island of palette-knife paint — a diagonal band, a scraped block or a torn stroke — with visible ridges, scrapes, broken edges and soft shadows from its thickness, and the subject modelled inside it like a small recognisable sculpture, in a dominant paint colour plus dark structure and key highlights drawn from the photo, with a short meaningful title and a few tiny editorial notes (exact user text is used word for word). Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-020 or asks for impasto miniature scenes, palette-knife sculpted paint or textured paint-island illustration from a photo.",
   "short_description": "斜刮油彩岛·油画刀厚涂·粗纸浮雕画：把照片里的主体做成长在油画刀厚涂颜料里的立体微缩场景",
   "zh-CN": {
     "name": "斜刮油彩岛·油画刀厚涂·粗纸浮雕画",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Impasto Micro-Landscape",
+    "name": "Scraped Paint Island · Palette-Knife Impasto · Paper Relief",
+    "old_name": "Impasto Micro-Landscape",
+    "open": "Ever thought about scooping up a scene with a palette knife and plastering it straight onto rough paper? That's its whole job, and the tiny figures and objects all grow right out of the thick paint.",
+    "points": [
+      {
+        "title": "Scraped blue keeps the dance moving",
+        "text": "In the “MIDNIGHT TWIST” one, two people stand at the edge of a blue-and-orange circle. A whole slab of blue paint is scraped diagonally from bottom-left to top-right, with jagged streaks flying off the edges. The dancers are frozen in place, yet the knife marks keep surging forward, so the dance feels like it never stopped.",
+        "sample": "sample-04.jpg"
+      },
+      {
+        "title": "Scraped thick, still the tissue",
+        "text": "In the one with the napping orange figure, the soft tissue is swapped for thick white paint. Sharp diagonal creases are scraped across the surface, and its bottom edge arches up, slightly ragged. The material has turned thick and stiff, yet the way it drapes over the figure stays the same, so you can still tell it's a little blanket.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "Start with a diagonal patch of palette-knife impasto scraped onto rough paper, and describe the knife marks, ridges, and shadows right in the prompt. Then embed the shrunken subject inside so its base melts into the thick paint. When the figures and setting share the same thickness, the picture carries real weight.",
+    "trick_prompt": "Coarse-textured paper with wide negative space, a diagonal patch of palette-knife impasto scraped across the centre with ridges and soft shadows; a three-dimensional miniature subject embedded in the paint and blending into the knife marks, colours drawn from the original photo.",
+    "when": "Good for any photo with a strong main colour and a clear scene: a dinner against a red wall, a candid dance-floor shot, a backlit portrait, or a tabletop still life.",
     "tagline": "Turns the subject and story of a photo into a tactile miniature scene growing out of a slab of thick impasto paint.",
     "look": "On wide warm-white or ivory textured paper sits one irregular, directional island of thick paint: a diagonal band, a scraped block or a long, torn stroke. The paint has real palette-knife texture: build-up, scrapes, ridges, broken edges, bare paper, small highlights and the soft shadows thick paint casts. The subject grows inside it like a small sculpture, held up, embedded or partly covered by paint, with detail where it is needed for recognition and the rest dissolving into the strokes or fading at the edges. Colour comes from the most emotional colour relationship in the photo: one dominant paint colour with a little dark structure and a few key highlights. Text is a short title tied closely to the picture with very few small editorial notes; any exact wording you supply is used word for word.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "厚塗りミニ風景",
-    "tagline": "写真の主役と物語を、厚塗りの絵の具の塊から生えてくる、触れそうな立体のミニチュア風景にします。",
+    "name": "斜めの絵具の島・パレットナイフの厚塗り・荒目紙のレリーフ",
+    "old_name": "厚塗りミニ風景",
+    "open": "パレットナイフでひと場面をまるごとすくって、粗い紙に塗りつけてみたことはありますか。まさにそれをやる画風で、小さな人も物も、みんな厚い絵具の中から生えてきます。",
+    "points": [
+      {
+        "title": "ステップごと前へ走る斜めの青",
+        "text": "真夜中にツイストを踊る1枚では、2人が青とオレンジの円の縁を踏んでいます。青い絵具の塊が左下から右上へ斜めにぐっと塗り伸ばされ、端からトゲのように細くかすれた筋が何本も飛び出しています。人はぴたりと止まっているのに、ナイフの跡だけは前へ走り続けていて、ステップがまだ途切れていないように見えます。",
+        "sample": "sample-04.jpg"
+      },
+      {
+        "title": "厚塗りになっても、やっぱりティッシュ",
+        "text": "ミカンの小さな人形がお昼寝している1枚では、やわらかいティッシュが白い厚塗りの絵具に変わっています。表面には斜めに硬い折り目がくっきり刻まれ、下の縁は少し丸く浮き上がって、かすかにギザギザが残っています。素材は厚く硬くなったのに、体にかけたときの折り方はそのままなので、ちゃんと小さな掛け布団に見えます。",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "まず荒目の紙に絵具を斜めに厚く塗り伸ばすよう指定して、ナイフの跡、絵具の盛り上がった筋、影まで書き添えます。そのあとで小さくした被写体を埋め込み、下の部分を厚い絵具に溶け込ませます。人も景色も同じ厚みを持つので、画面にぐっと重みが生まれます。",
+    "trick_prompt": "荒目の紙に大きな余白を取り、中央にパレットナイフの厚塗りで絵具を斜めに塗り伸ばした塊を配置。盛り上がった筋と柔らかな影を残す。立体ミニチュアの被写体を絵具に埋め込み、ナイフの跡になじませる。配色は元写真から取る。",
+    "when": "メインの色がはっきりしていて、場面が分かりやすい写真に合います。たとえば、赤い壁の前での食事、ダンスフロアのスナップ、逆光の人物写真、テーブルの上の物撮りなどです。",
+    "tagline": "写真の被写体と物語を、厚塗りの絵具の塊から立ち上がる、手で触れられそうな立体ミニチュアのシーンに仕上げます。",
     "look": "広い温かな白やアイボリーの粗い紙の上に、不規則で方向のある厚塗りの絵の具の島が一つあります。斜めの色の帯、削り取った色の塊、裂けたような長いストロークなどです。絵の具には本物のペインティングナイフの質感があり、盛り上がり、削り跡、稜線、割れた縁、下地ののぞき、小さなハイライト、厚みが落とすやわらかな影が見えます。主役は小さな彫刻のように絵の具の中から生え、支えられ、埋め込まれ、一部は覆われます。見分けに必要なところだけ細部があり、ほかは筆致に溶けたり縁で消えたりします。色は写真のいちばん感情のこもった色の関係から取り、主となる絵の具の色一つに、少しの暗い構造色と要所の明るい色を加えます。文字は絵と強く結びついた短いタイトルと、ごく少ない編集的な小さな文字で、あなたが指定した文言はそのまま一字一句使います。",
     "traits": [
-      "厚塗りの絵の具の島",
-      "ナイフの削り跡",
+      "厚塗りの絵具の島",
+      "パレットナイフの跡",
       "立体ミニチュア",
       "紙の余白",
-      "編集的な文字組み"
+      "エディトリアル風のレイアウト"
     ],
     "good": [
       "小さな物語のある場面：海の漁船、丘の上の一軒家、雨の中で傘をさす人",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "임파스토 미니 풍경",
-    "tagline": "사진 속 주인공과 이야기를 두꺼운 임파스토 물감 덩어리에서 자라나는, 만질 수 있을 듯한 입체 미니어처 장면으로 만듭니다.",
+    "name": "사선 물감 섬 · 팔레트 나이프 임파스토 · 종이 부조",
+    "old_name": "임파스토 미니 풍경",
+    "open": "팔레트 나이프로 한 장면을 떠서 거친 종이에 그대로 발라 보는 상상을 해 본 적 있나요? 딱 그 작업을 하는 스타일이라 작은 사람과 물건이 모두 두꺼운 물감 속에서 솟아나 있어요.",
+    "points": [
+      {
+        "title": "사선 파랑이 끌고 가는 춤",
+        "text": "한밤중에 트위스트를 추는 그림에서는 두 사람이 파란색과 주황색 원 가장자리를 밟고 있어요. 파란 물감 덩어리를 왼쪽 아래에서 오른쪽 위로 사선으로 긁어 올렸고, 가장자리에는 거친 물감 가닥이 여기저기 튀어나와 있어요. 사람은 멈춰 있는데 나이프 자국은 여전히 앞으로 달려 나가듯 남아 있어서, 춤이 아직 안 끝난 것처럼 느껴져요.",
+        "sample": "sample-04.jpg"
+      },
+      {
+        "title": "두껍게 긁어 올려도 여전히 휴지",
+        "text": "귤 인형이 낮잠 자는 그림에서는 부드러운 휴지가 두꺼운 흰색 물감으로 바뀌었어요. 표면에 사선으로 긁어 만든 단단한 접힘 자국이 있고, 아랫단은 살짝 아치처럼 들뜨면서 가장자리가 조금 거칠어요. 재질은 두껍고 단단해졌지만 몸을 덮는 접힌 모양은 그대로 남아 있어서, 여전히 작은 이불로 바로 알아볼 수 있어요.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "먼저 거친 종이 위에 팔레트 나이프 임파스토로 두꺼운 물감을 사선으로 긁어 올리고, 나이프 자국과 도톰하게 솟은 물감 능선, 그림자까지 적어 주세요. 그다음 작게 줄인 대상을 그 안에 끼워 넣어 아래쪽이 두꺼운 물감에 녹아들게 해요. 사람과 배경이 같은 두께를 함께 쓰니까 화면에 묵직한 무게감이 생겨요.",
+    "trick_prompt": "거친 질감의 종이 위 넓은 여백, 가운데 사선으로 긁어 올린 팔레트 나이프 임파스토 물감 덩어리와 도톰한 물감 능선, 부드러운 그림자; 물감 속에 박혀 나이프 터치에 녹아든 입체 미니어처 대상, 원본 사진에서 가져온 색감",
+    "when": "주된 색이 선명하고 장면이 분명한 사진이면 바로 쓸 수 있어요. 빨간 벽 앞 식사 모임, 댄스 플로어 스냅, 역광 인물 사진, 테이블 연출 사진 같은 장면이요.",
+    "tagline": "사진 속 대상과 이야기를 두꺼운 임파스토 물감 덩어리 속에서 솟아난, 만져질 듯한 입체 미니어처 장면으로 만듭니다.",
     "look": "넓은 따뜻한 흰색이나 아이보리색 거친 종이 위에 불규칙하고 방향성이 있는 두꺼운 물감 섬이 하나 있습니다. 사선 색띠, 긁어낸 색 덩어리, 찢긴 듯한 긴 붓질 같은 모양입니다. 물감에는 진짜 페인팅 나이프 질감이 있어 쌓임, 긁힌 자국, 능선, 깨진 가장자리, 드러난 바탕, 작은 하이라이트, 두께가 만드는 부드러운 그림자가 보입니다. 주인공은 작은 조각처럼 물감 속에서 자라나 받쳐지고 박히고 일부는 덮이며, 알아보는 데 필요한 곳에만 세부가 있고 나머지는 붓질에 녹거나 가장자리에서 사라집니다. 색은 사진에서 가장 감정적인 색 관계에서 가져와 주된 물감 색 하나에 약간의 어두운 구조색과 핵심 밝은 색을 더합니다. 글자는 그림과 단단히 묶인 짧은 제목과 아주 적은 편집용 작은 글자이며, 직접 준 정확한 문구는 한 글자도 바꾸지 않고 씁니다.",
     "traits": [
       "임파스토 물감 섬",
-      "나이프 긁힌 자국",
+      "팔레트 나이프 자국",
       "입체 미니어처",
       "종이 여백",
-      "편집 타이포그래피"
+      "에디토리얼 레이아웃"
     ],
     "good": [
       "작은 이야기가 있는 장면: 바다 위 고깃배, 언덕 위 외딴 집, 빗속에 우산 쓴 사람",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "منظر مصغّر بطلاء سميك",
-    "tagline": "يحوّل عنصر الصورة وحكايتها إلى مشهد مصغّر مجسّم يكاد يُلمس، ينمو من كتلة طلاء سميك.",
+    "name": "جزيرة طلاء مائلة · تلوين سميك بسكين الألوان · ورق خشن بارز",
+    "old_name": "منظر مصغّر بطلاء سميك",
+    "open": "هل تخيّلت أن تكشط مشهداً بسكين الألوان وتفرده على ورق خشن؟ هذا الأسلوب لا يفعل غير ذلك، فالشخصيات الصغيرة والأغراض تنمو كلها من داخل الطلاء السميك.",
+    "points": [
+      {
+        "title": "أزرق مائل يدفع خطوات الرقص",
+        "text": "في لوحة MIDNIGHT TWIST (رقصة التويست في منتصف الليل)، يقف شخصان عند حافة الدائرة الزرقاء والبرتقالية. سُحبت كتلة الطلاء الزرقاء كلها بشكل مائل من أسفل اليسار إلى أعلى اليمين، وتطايرت من حوافها زوائد وخيوط رفيعة من الطلاء. تجمّد الشخصان في مكانهما، لكن آثار سكين الألوان ما تزال تندفع نحو الأمام، فتشعر بأن الرقصة لم تتوقف.",
+        "sample": "sample-04.jpg"
+      },
+      {
+        "title": "المنديل السميك يبقى غطاءً",
+        "text": "في لوحة «قيلولة البرتقال»، تحوّل المنديل الورقي الناعم إلى طلاء أبيض سميك يغطي الشخصية الصغيرة النائمة. شُكّلت على سطحه بالسكين ثنيات مائلة صلبة، وتقوّست حافته السفلية قليلاً مع أطراف خشنة. صارت الخامة أسمك وأصلب، لكن طريقة الطيّ والتغطية بقيت كما هي، فيسهل التعرّف على المنديل فوراً كغطاء صغير.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "افرد أولاً بقعة مائلة من الطلاء السميك على ورق خشن، وصِفْ آثار سكين الألوان ونتوءاتها وظلالها. بعد ذلك، اغرس العناصر المصغّرة بداخلها واجعل قواعدها تذوب في الطلاء السميك. عندما يتشارك الشخص والمشهد السماكة نفسها، تكتسب اللوحة وزناً ملموساً.",
+    "trick_prompt": "ورق خشن مع فراغ واسع، في وسطه بقعة مائلة مفرودة بأسلوب تلوين سميك بسكين الألوان مع نتوءات وظلال ناعمة؛ عناصر مصغّرة مجسّمة منغرسة داخل الطلاء وممتزجة بآثار الضربات، بألوان مستخرجة من الصورة الأصلية.",
+    "when": "يناسب هذا الأسلوب الصور ذات اللون الرئيسي الواضح والمشهد المفهوم: تجمع حول مائدة أمام جدار أحمر، أو لقطة عفوية في حلبة رقص، أو صورة شخصية بإضاءة خلفية، أو تنسيق بسيط على طاولة.",
+    "tagline": "يحوّل موضوع الصورة وحكايتها إلى مشهد مصغّر مجسّم ينمو داخل كتلة طلاء سميك ويبدو ملموساً.",
     "look": "على ورق خشن واسع بلون أبيض دافئ أو عاجي تقوم جزيرة واحدة غير منتظمة من الطلاء السميك لها اتجاه واضح: شريط مائل أو كتلة مكشوطة أو ضربة طويلة ممزقة الأطراف. للطلاء ملمس حقيقي لسكين الرسم: تراكم وكشط وحواف بارزة وأطراف مكسورة وورق مكشوف ولمعات صغيرة وظلال ناعمة يلقيها السمك. ينمو العنصر داخلها كمنحوتة صغيرة، يحمله الطلاء أو يغرسه أو يغطي بعضه، وتتركز التفاصيل حيث يلزم التعرّف عليه، بينما يذوب الباقي في الضربات أو يتلاشى عند الحواف. يُؤخذ اللون من أكثر علاقات الألوان تأثيراً في الصورة: لون طلاء غالب مع قليل من اللون الداكن للبنية وبعض اللمعات الأساسية. النص عنوان قصير وثيق الصلة بالصورة مع ملاحظات تحريرية صغيرة قليلة جداً، وأي نص دقيق تقدّمه يُستخدم حرفياً.",
     "traits": [
       "جزيرة طلاء سميك",
-      "آثار سكين الرسم",
+      "آثار سكين الألوان",
       "مجسّم مصغّر",
-      "فراغ الورق",
-      "تنسيق تحريري"
+      "مساحة فارغة على الورق",
+      "إخراج تحريري"
     ],
     "good": [
       "مشاهد فيها حكاية صغيرة: قارب صيد في البحر، بيت وحيد على تلّ، شخص بمظلة تحت المطر",

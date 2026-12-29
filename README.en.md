@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 020｜Impasto Micro-Landscape
+# XXD Panel 020｜Scraped Paint Island · Palette-Knife Impasto · Paper Relief
 
 **Turns the subject and story of a photo into a tactile miniature scene growing out of a slab of thick impasto paint.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Ever thought about scooping up a scene with a palette knife and plastering it straight onto rough paper? That's its whole job, and the tiny figures and objects all grow right out of the thick paint.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090148356597428723"><img src="./assets/examples/sample-04.jpg" alt="Scraped blue keeps the dance moving"></a><br><strong>Scraped blue keeps the dance moving</strong><br>In the “MIDNIGHT TWIST” one, two people stand at the edge of a blue-and-orange circle. A whole slab of blue paint is scraped diagonally from bottom-left to top-right, with jagged streaks flying off the edges. The dancers are frozen in place, yet the knife marks keep surging forward, so the dance feels like it never stopped.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090148356597428723"><img src="./assets/examples/sample-02.jpg" alt="Scraped thick, still the tissue"></a><br><strong>Scraped thick, still the tissue</strong><br>In the one with the napping orange figure, the soft tissue is swapped for thick white paint. Sharp diagonal creases are scraped across the surface, and its bottom edge arches up, slightly ragged. The material has turned thick and stiff, yet the way it drapes over the figure stays the same, so you can still tell it's a little blanket.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Start with a diagonal patch of palette-knife impasto scraped onto rough paper, and describe the knife marks, ridges, and shadows right in the prompt. Then embed the shrunken subject inside so its base melts into the thick paint. When the figures and setting share the same thickness, the picture carries real weight.
+
+Copy this line:
+
+> Coarse-textured paper with wide negative space, a diagonal patch of palette-knife impasto scraped across the centre with ridges and soft shadows; a three-dimensional miniature subject embedded in the paint and blending into the knife marks, colours drawn from the original photo.
+
+**When to use it:** Good for any photo with a strong main colour and a clear scene: a dinner against a red wall, a candid dance-floor shot, a backlit portrait, or a tabletop still life.
+
+**Formerly:** Impasto Micro-Landscape<br>**Keywords:** Impasto paint island · Palette-knife scrapes · Sculpted miniature · Paper whitespace · Editorial type
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 020 prompt.
 
-- **What it looks like:** On wide warm-white or ivory textured paper sits one irregular, directional island of thick paint: a diagonal band, a scraped block or a long, torn stroke. The paint has real palette-knife texture: build-up, scrapes, ridges, broken edges, bare paper, small highlights and the soft shadows thick paint casts. The subject grows inside it like a small sculpture, held up, embedded or partly covered by paint, with detail where it is needed for recognition and the rest dissolving into the strokes or fading at the edges. Colour comes from the most emotional colour relationship in the photo: one dominant paint colour with a little dark structure and a few key highlights. Text is a short title tied closely to the picture with very few small editorial notes; any exact wording you supply is used word for word.
-- **Keywords:** Impasto paint island · Palette-knife scrapes · Sculpted miniature · Paper whitespace · Editorial type
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

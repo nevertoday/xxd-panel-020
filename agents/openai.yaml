@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-020"
   short_description: "斜刮油彩岛·油画刀厚涂·粗纸浮雕画：把照片里的主体做成长在油画刀厚涂颜料里的立体微缩场景"
-  default_prompt: "Use $xxd-panel-020 to turn my photo into Impasto Micro-Landscape artwork."
+  default_prompt: "Use $xxd-panel-020 to turn my photo into Scraped Paint Island artwork."
 
 policy:
   allow_implicit_invocation: true
